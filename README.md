@@ -10,15 +10,11 @@ This repository is a **showcase**. It documents what the product does and where 
 
 ## Live demo
 
-| Edition | What it is | Link |
-| --- | --- | --- |
-| Platform | Multi-tenant: anyone signs up, builds a site, gets a dashboard and a public URL. Includes an admin area. | https://bunyan-platform.onrender.com |
-| Demo site | A finished company site built on the platform (Nile Development, Arabic + English) | https://bunyan-platform.onrender.com/u/nile-development |
-| Single edition | One-tenant install: the whole product for one site, no sign-up for visitors | https://bunyan-site.onrender.com |
+### https://bunyan-site.onrender.com
 
-The demo runs on a free instance, so the first visit of the day can take up to a minute to wake. Its data resets every 24 hours.
+A finished company site built with Bunyan: Arabic and English, the visitor switches language without leaving the page, and the location is a real Google Maps embed.
 
-Demo admin account: `admin@bunyan.test` — the password is shared on request.
+The demo runs on a free instance, so the first visit of the day can take up to a minute to wake. Its data is rebuilt from the seeders every 24 hours.
 
 ## What it does
 
@@ -69,13 +65,11 @@ All rights reserved. See [LICENSE](LICENSE). No part of this product may be copi
 
 ## التجربة
 
-- المنصة (متعددة المستأجرين + لوحة أدمن): https://bunyan-platform.onrender.com
-- موقع جاهز مبني على المنصة (شركة النيل للتطوير العقاري، عربي/إنجليزي): https://bunyan-platform.onrender.com/u/nile-development
-- النسخة المفردة (موقع واحد لكل تثبيت): https://bunyan-site.onrender.com
+### https://bunyan-site.onrender.com
+
+موقع شركة جاهز مبني ببنيان: عربي وإنجليزي، والزائر بيقلب اللغة من غير ما يسيب الصفحة، والخريطة خريطة جوجل حقيقية.
 
 الديمو شغّال على استضافة مجانية، فأول زيارة في اليوم ممكن تاخد لحد دقيقة لحد ما يفتح، والبيانات بترجع لحالتها كل ٢٤ ساعة.
-
-حساب الأدمن للتجربة: `admin@bunyan.test` — الباسورد يتبعت عند الطلب.
 
 ## بيعمل إيه
 
